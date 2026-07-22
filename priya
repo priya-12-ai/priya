@@ -1,0 +1,48 @@
+<html>
+<head>
+<title>REGISTRATION FROM</tile>
+<link rel="stylesheet" href="reg.css">
+</head>
+<body>
+<div class="registration">
+<h2>REGISTER HERE</h2> 
+<div class="container">
+<form>
+<img class="avatar" src="logo" alt="avatar image">
+<br>
+<br>
+<label>full name:</label><br>
+<input type="text" name="username" placeholder="name.." required>
+<br>
+<label> email:</label/> <br>
+<input type = "email"name="email address"placeholder="email address" required>
+<br>
+<label>date of birth:</label><br>
+<input type="data"name="dob" required><br>
+<br>
+<label> country:</label><br>
+<select name="country">
+<option value="select"disabled selected>--select country--</option>
+<option value="india">INDIA</option>
+<option value="USA">USA</option>
+<option value="CANADA">CANADA</option>
+<option value="UK">UK</option>
+<option value="ENGLAND">ENGLAND</option>
+</select>
+<br>
+<label>phone number:</label><br>
+<input type ="tel"name="phone number"placeholder="enter phone number..."required>
+<br>
+<label> password:</label><br>
+<input type="password"name="user password"placeholder="password" required>
+<br>
+<label>confirm password:</label><br>
+<input type="password" name="confirm user password" placeholder="confirm password"required>
+<br>
+<input type="checkbox" required>I agree to terms & conditions<br>
+<input type="submit"value="register">
+</form>
+</div>
+</div>
+</body>
+</html>
